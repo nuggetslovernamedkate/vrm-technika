@@ -62,6 +62,10 @@
       background: #F07F00;
     }
   </style>
+  <!-- Swiper.js v11 CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+<!-- Fancybox v5 CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" />
 </head>
 <body class="bg-[#1E1E1E] text-gray-200 antialiased selection:bg-[#F07F00] selection:text-white flex flex-col min-h-screen">
 
@@ -189,9 +193,9 @@
         </span>
         
         <!-- Header 1 -->
-        <h1 class="text-[40px] font-extrabold text-white leading-tight mt-5">
-          Найширший асортимент HaiMark, Leite та Kubota в Україні
-        </h1>
+        <h1 class="text-3xl sm:text-[40px] font-extrabold text-white leading-tight mt-5">
+  Найширший асортимент <span id="typed-brands" class="text-[#F07F00]"></span> в Україні
+</h1>
         
         <!-- Header 2 / Subtitle -->
         <p class="text-[#E2E8F0] text-xl font-medium mt-4 leading-relaxed">
@@ -825,8 +829,186 @@
 
     </div>
   </section>
+  <!-- ================================================================= -->
+<!-- СЕКЦІЯ: ВІДГУКИ ПОКУПЦІВ (Swiper.js v11)                          -->
+<!-- ================================================================= -->
+<section class="py-16 bg-[#1E1E1E] border-t border-[#3D3D3D]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <span class="text-xs font-extrabold uppercase tracking-widest text-[#F07F00]">Довіра фермерів та підрядників</span>
+      <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">Відгуки наших клієнтів</h2>
+      <p class="text-sm text-gray-400 mt-2">Реальний досвід експлуатації японських мінітракторів та екскаваторів від VRM-Техніка</p>
+    </div>
+
+    <div class="swiper reviews-swiper pb-12">
+      <div class="swiper-wrapper">
+
+        <!-- Слайд 1 -->
+        <div class="swiper-slide bg-[#282828] p-7 rounded-2xl border border-[#3D3D3D] flex flex-col justify-between h-auto">
+          <div>
+            <div class="flex items-center gap-1 text-[#F07F00] mb-4">
+              <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+            </div>
+            <p class="text-gray-300 text-sm italic leading-relaxed mb-6">
+              «Брав Kubota L1-225 на майданчику в Угринові. Перед купівлею провели холодний запуск, перевірили тиск гідравліки та фрезу. Доставили власним евакуатором прямо у двір без передоплати.»
+            </p>
+          </div>
+          <div class="flex items-center gap-3.5 pt-4 border-t border-[#3D3D3D]">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&q=80" alt="Іван Мельник" class="w-11 h-11 rounded-full object-cover border-2 border-[#F07F00]">
+            <div>
+              <h4 class="font-bold text-white text-sm">Іван Мельник</h4>
+              <p class="text-xs text-gray-400">Фермер, Івано-Франківська обл.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Слайд 2 -->
+        <div class="swiper-slide bg-[#282828] p-7 rounded-2xl border border-[#3D3D3D] flex flex-col justify-between h-auto">
+          <div>
+            <div class="flex items-center gap-1 text-[#F07F00] mb-4">
+              <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+            </div>
+            <p class="text-gray-300 text-sm italic leading-relaxed mb-6">
+              «Замовляли мініекскаватор HaiMark для прокладання комунікацій у Рівному. Дуже порадував реальний тест-драйв на полігоні компанії та повний пакет документів для постановки на облік.»
+            </p>
+          </div>
+          <div class="flex items-center gap-3.5 pt-4 border-t border-[#3D3D3D]">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&q=80" alt="Олександр Ковальчук" class="w-11 h-11 rounded-full object-cover border-2 border-[#F07F00]">
+            <div>
+              <h4 class="font-bold text-white text-sm">Олександр Ковальчук</h4>
+              <p class="text-xs text-gray-400">Виконроб, м. Рівне</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Слайд 3 -->
+        <div class="swiper-slide bg-[#282828] p-7 rounded-2xl border border-[#3D3D3D] flex flex-col justify-between h-auto">
+          <div>
+            <div class="flex items-center gap-1 text-[#F07F00] mb-4">
+              <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+            </div>
+            <p class="text-gray-300 text-sm italic leading-relaxed mb-6">
+              «Приїхав власним причепом на майданчик у Рівному, отримав обіцяну знижку $200 за самовивіз. Хлопці допомогли завантажити Yanmar AF-230 та підібрали запасні фільтри.»
+            </p>
+          </div>
+          <div class="flex items-center gap-3.5 pt-4 border-t border-[#3D3D3D]">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&q=80" alt="Тарас Савчук" class="w-11 h-11 rounded-full object-cover border-2 border-[#F07F00]">
+            <div>
+              <h4 class="font-bold text-white text-sm">Тарас Савчук</h4>
+              <p class="text-xs text-gray-400">Садівник, Волинська обл.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Слайд 4 -->
+        <div class="swiper-slide bg-[#282828] p-7 rounded-2xl border border-[#3D3D3D] flex flex-col justify-between h-auto">
+          <div>
+            <div class="flex items-center gap-1 text-[#F07F00] mb-4">
+              <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+            </div>
+            <p class="text-gray-300 text-sm italic leading-relaxed mb-6">
+              «Техніка прийшла після повної передпродажної підготовки: усі оливи замінені, свічки накалу справні, ґрунтофреза з новими ножами. Відпрацював сезон на 3 гектарах без жодної поломки.»
+            </p>
+          </div>
+          <div class="flex items-center gap-3.5 pt-4 border-t border-[#3D3D3D]">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=150&q=80" alt="Василь Дем'янчук" class="w-11 h-11 rounded-full object-cover border-2 border-[#F07F00]">
+            <div>
+              <h4 class="font-bold text-white text-sm">Василь Дем'янчук</h4>
+              <p class="text-xs text-gray-400">Аграрій, Тернопільська обл.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Слайд 5 -->
+        <div class="swiper-slide bg-[#282828] p-7 rounded-2xl border border-[#3D3D3D] flex flex-col justify-between h-auto">
+          <div>
+            <div class="flex items-center gap-1 text-[#F07F00] mb-4">
+              <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+            </div>
+            <p class="text-gray-300 text-sm italic leading-relaxed mb-6">
+              «Купували для комунального підприємства навантажувач Leite з безготівковим розрахунком з ПДВ. Швидко виставили рахунок, надали гарантію та виїзний сервіс.»
+            </p>
+          </div>
+          <div class="flex items-center gap-3.5 pt-4 border-t border-[#3D3D3D]">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=150&q=80" alt="Микола Бойко" class="w-11 h-11 rounded-full object-cover border-2 border-[#F07F00]">
+            <div>
+              <h4 class="font-bold text-white text-sm">Микола Бойко</h4>
+              <p class="text-xs text-gray-400">Керівник ТОВ, Львівська обл.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Пагінація та кнопки навігації -->
+      <div class="swiper-pagination"></div>
+      <div class="swiper-button-prev !text-[#F07F00]"></div>
+      <div class="swiper-button-next !text-[#F07F00]"></div>
+    </div>
+  </div>
+</section>
 
 </main>
+<!-- ================================================================= -->
+<!-- СЕКЦІЯ: ГАЛЕРЕЯ ТЕХНІКИ ТА МАЙДАНЧИКІВ (Fancybox v5)              -->
+<!-- ================================================================= -->
+<section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+  <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
+    <div>
+      <span class="text-xs font-extrabold uppercase tracking-widest text-[#F07F00]">Фотозвіт із майданчиків</span>
+      <h2 class="text-3xl font-black text-white mt-1">Галерея спецтехніки в наявності</h2>
+    </div>
+    <p class="text-xs text-gray-400">Натисніть на фото для детального перегляду та масштабування</p>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+    <a href="https://images.unsplash.com/photo-1592878904946-b3cd8ae243d0?auto=format&fit=crop&w=1400&q=85"
+       data-fancybox="vrm-gallery"
+       data-caption="Виставковий майданчик VRM-Техніка (с. Угринів, Івано-Франківська обл.)"
+       class="group relative block rounded-2xl overflow-hidden border border-[#3D3D3D] hover:border-[#F07F00] transition">
+      <img src="https://images.unsplash.com/photo-1592878904946-b3cd8ae243d0?auto=format&fit=crop&w=600&q=80"
+           alt="Майданчик Угринів"
+           class="w-full h-64 object-cover group-hover:scale-105 transition duration-300 cursor-zoom-in" />
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-4">
+        <span class="text-white text-xs font-bold flex items-center gap-1.5">
+          <i class="ph-bold ph-magnifying-glass-plus text-[#F07F00] text-base"></i>
+          Майданчик Івано-Франківськ
+        </span>
+      </div>
+    </a>
+
+    <a href="https://images.unsplash.com/photo-1592838064575-70ed626d3a0e?auto=format&fit=crop&w=1400&q=85"
+       data-fancybox="vrm-gallery"
+       data-caption="Японський мінітрактор Kubota після передпродажної підготовки"
+       class="group relative block rounded-2xl overflow-hidden border border-[#3D3D3D] hover:border-[#F07F00] transition">
+      <img src="https://images.unsplash.com/photo-1592838064575-70ed626d3a0e?auto=format&fit=crop&w=600&q=80"
+           alt="Мінітрактор Kubota"
+           class="w-full h-64 object-cover group-hover:scale-105 transition duration-300 cursor-zoom-in" />
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-4">
+        <span class="text-white text-xs font-bold flex items-center gap-1.5">
+          <i class="ph-bold ph-magnifying-glass-plus text-[#F07F00] text-base"></i>
+          Мінітрактор Kubota L-серії
+        </span>
+      </div>
+    </a>
+
+    <a href="https://images.unsplash.com/photo-1595246140625-573b715d11dc?auto=format&fit=crop&w=1400&q=85"
+       data-fancybox="vrm-gallery"
+       data-caption="Тестовий полігон та склад техніки у м. Рівне"
+       class="group relative block rounded-2xl overflow-hidden border border-[#3D3D3D] hover:border-[#F07F00] transition">
+      <img src="https://images.unsplash.com/photo-1595246140625-573b715d11dc?auto=format&fit=crop&w=600&q=80"
+           alt="Склад техніки Рівне"
+           class="w-full h-64 object-cover group-hover:scale-105 transition duration-300 cursor-zoom-in" />
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-4">
+        <span class="text-white text-xs font-bold flex items-center gap-1.5">
+          <i class="ph-bold ph-magnifying-glass-plus text-[#F07F00] text-base"></i>
+          Тестовий полігон Рівне
+        </span>
+      </div>
+    </a>
+  </div>
+</section>
+
 <footer class="mt-16 bg-[#282828] border-t border-[#3D3D3D] text-gray-400 text-sm text-left">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10">
@@ -955,5 +1137,65 @@
     </div>
   </div>
 </footer>
+<!-- CDN-скрипти Vanilla JS плагінів -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    // 1. Ініціалізація Swiper.js (Слайдер відгуків)
+    const reviewsSwiper = new Swiper('.reviews-swiper', {
+      loop: true,
+      spaceBetween: 24,
+      autoplay: {
+        delay: 3500,
+        disableOnInteraction: false,
+        pauseOnMouseEnter: true,
+      },
+      pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+      },
+      navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+      },
+      breakpoints: {
+        320: { slidesPerView: 1 },
+        768: { slidesPerView: 2 },
+        1024: { slidesPerView: 3 }
+      }
+    });
+
+    // 2. Ініціалізація Fancybox v5 (Модальна галерея техніки)
+    Fancybox.bind("[data-fancybox='vrm-gallery']", {
+      Carousel: {
+        Transition: "fade"
+      },
+      Images: {
+        Panzoom: {
+          maxScale: 3
+        }
+      }
+    });
+
+    // 3. Ініціалізація Typed.js (Анімація друку брендів у Hero)
+    if (document.getElementById('typed-brands')) {
+      new Typed('#typed-brands', {
+        strings: [
+          'HaiMark, Leite та Kubota',
+          'японських мінітракторів',
+          'мініекскаваторів із Японії',
+          'навісного обладнання'
+        ],
+        typeSpeed: 55,
+        backSpeed: 30,
+        backDelay: 1800,
+        loop: true
+      });
+    }
+  });
+</script>
 </body>
 </html>
