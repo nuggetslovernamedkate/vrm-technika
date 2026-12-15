@@ -1011,7 +1011,171 @@
     </a>
   </div>
 </section>
+<!-- ================================================================= -->
+<!-- ІНТЕРАКТИВНИЙ ВІДЖЕТ: КАЛЬКУЛЯТОР ДОСТАВКИ ТА ПІДГОТОВКИ ТЕХНІКИ  -->
+<!-- ================================================================= -->
+<section id="delivery-calculator-section" aria-labelledby="calc-heading" class="py-16 bg-[#1E1E1E] border-t border-[#3D3D3D]">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <span class="text-xs font-extrabold uppercase tracking-widest text-[#F07F00]">Онлайн-розрахунок</span>
+      <h2 id="calc-heading" class="text-2xl sm:text-4xl font-black text-white mt-2">
+        Калькулятор доставки та підготовки техніки
+      </h2>
+      <p class="text-sm sm:text-base text-gray-400 mt-3">
+        Розрахуйте орієнтовну вартість транспортування власним евакуатором «VRM-Техніка» та додаткового сервісу.
+      </p>
+    </div>
 
+    <div data-vrm-calculator class="bg-[#282828] border border-[#3D3D3D] rounded-2xl p-6 sm:p-8 shadow-2xl">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        
+        <!-- Ліва колонка: Параметри вибору -->
+        <div class="lg:col-span-7 space-y-6">
+          
+          <!-- Параметр 1: Відстань доставки -->
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <label for="distance-km" class="block text-sm font-bold text-white">
+                1. Відстань від майданчика (с. Угринів / м. Рівне), км <span class="text-[#F07F00]">*</span>
+              </label>
+              <span class="text-xs text-gray-400">від 1 до 1500 км</span>
+            </div>
+            <input
+              type="number"
+              id="distance-km"
+              name="distance-km"
+              min="1"
+              max="1500"
+              step="1"
+              value="50"
+              required
+              aria-required="true"
+              aria-invalid="false"
+              aria-describedby="error-distance info-distance"
+              class="w-full h-12 px-4 rounded-xl bg-[#1E1E1E] text-white text-base font-semibold border border-[#3D3D3D] focus:outline-none focus:ring-2 focus:ring-[#F07F00] focus:border-[#F07F00] transition"
+            />
+            <p id="error-distance" role="alert" class="hidden text-xs font-semibold text-red-400 mt-2 flex items-center gap-1.5">
+              <i class="ph-bold ph-warning-circle text-sm"></i>
+              <span></span>
+            </p>
+            <p id="info-distance" class="hidden text-xs font-medium text-amber-400 mt-2"></p>
+          </div>
+
+          <!-- Параметр 2: Категорія спецтехніки -->
+          <div>
+            <label for="equipment-type" class="block text-sm font-bold text-white mb-2">
+              2. Категорія та габарити спецтехніки
+            </label>
+            <select
+              id="equipment-type"
+              name="equipment-type"
+              aria-describedby="error-equipment"
+              class="w-full h-12 px-4 rounded-xl bg-[#1E1E1E] text-white text-sm sm:text-base font-medium border border-[#3D3D3D] focus:outline-none focus:ring-2 focus:ring-[#F07F00] focus:border-[#F07F00] transition cursor-pointer"
+            >
+              <option value="mini-tractor">Мінітрактор до 24 к.с. (Kubota / Yanmar) — базовий тариф</option>
+              <option value="heavy-tractor">Трактор 25–45 к.с. з кабіною (+2 500 грн)</option>
+              <option value="mini-excavator">Гусеничний мініекскаватор HaiMark / Leite (+3 500 грн)</option>
+            </select>
+            <p id="error-equipment" role="alert" class="hidden text-xs font-semibold text-red-400 mt-2"></p>
+          </div>
+
+          <!-- Параметри 3–5: Додаткові сервісні опції -->
+          <fieldset class="space-y-3 pt-2 border-t border-[#3D3D3D]">
+            <legend class="text-sm font-bold text-white mb-2">3. Передпродажна підготовка та комплектація</legend>
+
+            <label for="service-to0" class="flex items-start gap-3 p-3.5 rounded-xl bg-[#1E1E1E] border border-[#3D3D3D] hover:border-gray-500 transition cursor-pointer">
+              <input type="checkbox" id="service-to0" class="w-5 h-5 mt-0.5 rounded bg-[#282828] border-[#3D3D3D] accent-[#F07F00] cursor-pointer" />
+              <div class="flex-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-sm font-semibold text-white">Розширене ТО-0 перед відправкою</span>
+                  <span class="text-xs font-bold text-[#F07F00] whitespace-nowrap">+4 200 грн</span>
+                </div>
+                <p class="text-xs text-gray-400 mt-0.5">Повна заміна моторного та трансмісійного мастила, паливного та масляного фільтрів.</p>
+              </div>
+            </label>
+
+            <label for="cutter-opt" class="flex items-start gap-3 p-3.5 rounded-xl bg-[#1E1E1E] border border-[#3D3D3D] hover:border-gray-500 transition cursor-pointer">
+              <input type="checkbox" id="cutter-opt" class="w-5 h-5 mt-0.5 rounded bg-[#282828] border-[#3D3D3D] accent-[#F07F00] cursor-pointer" />
+              <div class="flex-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-sm font-semibold text-white">Японська ґрунтофреза у комплекті</span>
+                  <span class="text-xs font-bold text-[#F07F00] whitespace-nowrap">+14 500 грн</span>
+                </div>
+                <p class="text-xs text-gray-400 mt-0.5">Оригінальна фреза шириною 140–160 см із встановленими новими ножами та карданом.</p>
+              </div>
+            </label>
+
+            <label for="warranty-opt" class="flex items-start gap-3 p-3.5 rounded-xl bg-[#1E1E1E] border border-[#3D3D3D] hover:border-gray-500 transition cursor-pointer">
+              <input type="checkbox" id="warranty-opt" class="w-5 h-5 mt-0.5 rounded bg-[#282828] border-[#3D3D3D] accent-[#F07F00] cursor-pointer" />
+              <div class="flex-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-sm font-semibold text-white">Розширена гарантія 12 місяців</span>
+                  <span class="text-xs font-bold text-[#F07F00] whitespace-nowrap">+3 000 грн</span>
+                </div>
+                <p class="text-xs text-gray-400 mt-0.5">Сервісне покриття на двигун, паливну апаратуру та КПП без обмеження мотогодин.</p>
+              </div>
+            </label>
+          </fieldset>
+        </div>
+
+        <!-- Права колонка: Блок підсумкового розрахунку -->
+        <div class="lg:col-span-5 bg-[#1E1E1E] border border-[#3D3D3D] rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <span class="inline-block text-xs font-bold uppercase tracking-wider text-[#F07F00] bg-[#F07F00]/10 px-3 py-1 rounded-lg">
+              Попередній кошторис
+            </span>
+            <h3 class="text-lg font-extrabold text-white mt-3">Деталізація розрахунку</h3>
+
+            <dl class="mt-5 space-y-3 text-sm border-b border-[#3D3D3D] pb-5">
+              <div class="flex justify-between gap-2">
+                <dt class="text-gray-400">Подача евакуатора:</dt>
+                <dd id="summary-base" class="font-semibold text-white">1 500 грн</dd>
+              </div>
+              <div class="flex justify-between gap-2">
+                <dt class="text-gray-400">Кілометраж (<span id="summary-km">50</span> км × 45 грн):</dt>
+                <dd id="summary-distance" class="font-semibold text-white">2 250 грн</dd>
+              </div>
+              <div class="flex justify-between gap-2">
+                <dt class="text-gray-400">Надбавка за габарити:</dt>
+                <dd id="summary-equipment" class="font-semibold text-white">0 грн</dd>
+              </div>
+              <div class="flex justify-between gap-2">
+                <dt class="text-gray-400">Додаткові опції:</dt>
+                <dd id="summary-options" class="font-semibold text-white">0 грн</dd>
+              </div>
+            </dl>
+
+            <div class="mt-5">
+              <span class="block text-xs uppercase tracking-wider text-gray-400">Разом до сплати:</span>
+              <p id="total-price" aria-live="polite" class="text-3xl sm:text-4xl font-black text-[#F07F00] mt-1 break-words tabular-nums">
+                3 750 грн
+              </p>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-[#3D3D3D] space-y-3">
+            <a
+              id="calc-order-btn"
+              href="checkout.html"
+              class="w-full h-12 px-5 bg-[#F07F00] hover:bg-[#D66F00] text-white text-sm font-extrabold rounded-xl transition flex items-center justify-center gap-2 shadow-lg shadow-[#F07F00]/20"
+            >
+              <i class="ph-bold ph-truck text-base"></i>
+              <span>Оформити доставку техніки</span>
+            </a>
+            <button
+              type="button"
+              id="calc-reset-btn"
+              class="w-full h-10 px-4 bg-[#282828] hover:bg-[#3D3D3D] text-gray-300 text-xs font-bold rounded-xl transition"
+            >
+              Скинути параметри
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
 <footer class="mt-16 bg-[#282828] border-t border-[#3D3D3D] text-gray-400 text-sm text-left">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10">
@@ -1200,5 +1364,6 @@
     }
   });
 </script>
+<script src="js/widget.js" defer></script>
 </body>
 </html>
