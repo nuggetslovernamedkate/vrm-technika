@@ -66,6 +66,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
 <!-- Fancybox v5 CSS -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚜</text></svg>">
 </head>
 <body class="bg-[#1E1E1E] text-gray-200 antialiased selection:bg-[#F07F00] selection:text-white flex flex-col min-h-screen">
 
@@ -1034,12 +1035,12 @@
           
           <!-- Параметр 1: Відстань доставки -->
           <div>
-            <div class="flex items-center justify-between mb-2">
-              <label for="distance-km" class="block text-sm font-bold text-white">
-                1. Відстань від майданчика (с. Угринів / м. Рівне), км <span class="text-[#F07F00]">*</span>
-              </label>
-              <span class="text-xs text-gray-400">від 1 до 1500 км</span>
-            </div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+  <label for="distance-km" class="block text-sm font-bold text-white">
+    1. Відстань від майданчика (с. Угринів / м. Рівне), км <span class="text-[#F07F00]">*</span>
+  </label>
+  <span class="text-xs text-gray-400 whitespace-nowrap">від 1 до 1500 км</span>
+</div>
             <input
               type="number"
               id="distance-km"
@@ -1176,6 +1177,129 @@
     </div>
   </div>
 </section>
+<!-- Секція адаптивної форми зворотного зв'язку -->
+<section id="feedback-section" aria-labelledby="feedbackHeading" class="max-w-3xl mx-auto px-4 py-12">
+  <div class="bg-[#282828] border border-[#3D3D3D] rounded-2xl p-6 sm:p-8 shadow-xl">
+    <div class="mb-6 border-b border-[#3D3D3D] pb-4">
+      <span class="text-xs font-extrabold uppercase tracking-widest text-[#F07F00]">Консультація інженера</span>
+      <h2 id="feedbackHeading" class="text-2xl sm:text-3xl font-black text-white mt-1">Зворотний зв'язок</h2>
+      <p class="text-xs sm:text-sm text-gray-400 mt-1">
+        Залиште запит щодо підбору техніки, наявності запчастин або умов доставки.
+      </p>
+    </div>
+
+    <form id="feedbackForm" novalidate class="space-y-5">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <!-- Поле: Ім'я -->
+        <div>
+          <label for="username" class="block text-xs font-semibold text-gray-200 mb-1.5">
+            Ваше ім'я <span class="text-[#F07F00]" aria-hidden="true">*</span>
+          </label>
+          <input type="text" id="username" name="username" autocomplete="name" required
+            aria-required="true" aria-invalid="false" aria-describedby="usernameError"
+            class="w-full h-12 px-4 rounded-xl bg-[#1E1E1E] text-white text-sm border border-[#3D3D3D] hover:border-gray-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F07F00] focus-visible:border-[#F07F00] transition">
+          <p id="usernameError" role="alert" class="hidden text-xs text-red-400 mt-1.5">
+            Введіть ім'я (мінімум 2 символи).
+          </p>
+        </div>
+
+        <!-- Поле: Емейл -->
+        <div>
+          <label for="email" class="block text-xs font-semibold text-gray-200 mb-1.5">
+            Електронна пошта <span class="text-[#F07F00]" aria-hidden="true">*</span>
+          </label>
+          <input type="email" id="email" name="email" autocomplete="email" required
+            aria-required="true" aria-invalid="false" aria-describedby="emailError"
+            class="w-full h-12 px-4 rounded-xl bg-[#1E1E1E] text-white text-sm border border-[#3D3D3D] hover:border-gray-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F07F00] focus-visible:border-[#F07F00] transition">
+          <p id="emailError" role="alert" class="hidden text-xs text-red-400 mt-1.5">
+            Введіть коректну електронну адресу (наприклад, user@gmail.com).
+          </p>
+        </div>
+
+        <!-- Поле: Телефон -->
+        <div class="md:col-span-2">
+          <div class="flex items-center justify-between gap-2 mb-1.5">
+            <label for="phone" class="block text-xs font-semibold text-gray-200">
+              Номер телефону (+380XXXXXXXXX) <span class="text-[#F07F00]" aria-hidden="true">*</span>
+            </label>
+            <button type="button" id="formatPhoneHint"
+              class="hidden text-xs text-[#F07F00] hover:underline font-semibold focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F07F00] rounded">
+              Перетворити у +380...
+            </button>
+          </div>
+          <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" required
+            aria-required="true" aria-invalid="false" aria-describedby="phoneError"
+            class="w-full h-12 px-4 rounded-xl bg-[#1E1E1E] text-white text-sm font-mono border border-[#3D3D3D] hover:border-gray-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F07F00] focus-visible:border-[#F07F00] transition">
+          <p id="phoneError" role="alert" class="hidden text-xs text-red-400 mt-1.5">
+            Введіть номер строго у форматі +380XXXXXXXXX (без пробілів, дужок та дефісів).
+          </p>
+        </div>
+
+        <!-- Поле: Повідомлення -->
+        <div class="md:col-span-2">
+          <label for="message" class="block text-xs font-semibold text-gray-200 mb-1.5">
+            Текст повідомлення <span class="text-[#F07F00]" aria-hidden="true">*</span>
+          </label>
+          <textarea id="message" name="message" rows="4" required
+            aria-required="true" aria-invalid="false" aria-describedby="messageError"
+            class="w-full p-4 rounded-xl bg-[#1E1E1E] text-white text-sm border border-[#3D3D3D] hover:border-gray-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F07F00] focus-visible:border-[#F07F00] transition resize-y"></textarea>
+          <p id="messageError" role="alert" class="hidden text-xs text-red-400 mt-1.5">
+            Повідомлення повинно містити щонайменше 10 символів.
+          </p>
+        </div>
+      </div>
+
+      <!-- Чекбокс згоди -->
+      <div>
+        <div class="flex items-start gap-3">
+          <input type="checkbox" id="agreement" name="agreement" required
+            aria-required="true" aria-invalid="false" aria-describedby="agreementError"
+            class="w-5 h-5 mt-0.5 rounded bg-[#1E1E1E] border-[#3D3D3D] accent-[#F07F00] cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F07F00]">
+          <label for="agreement" class="text-xs sm:text-sm text-gray-300 cursor-pointer select-none">
+            Я погоджуюсь з обробкою персональних даних та умовами
+            <a href="#" class="text-[#F07F00] hover:underline rounded">Політики конфіденційності</a>
+            <span class="text-[#F07F00]" aria-hidden="true">*</span>
+          </label>
+        </div>
+        <p id="agreementError" role="alert" class="hidden text-xs text-red-400 mt-1.5">
+          Необхідно підтвердити згоду з політикою конфіденційності.
+        </p>
+      </div>
+
+      <!-- Кнопка надсилання -->
+      <div class="pt-2">
+        <button type="submit"
+          class="w-full sm:w-auto min-w-[220px] h-12 px-8 bg-[#F07F00] hover:bg-[#D66F00] active:scale-[0.99] text-white font-extrabold text-sm rounded-xl shadow-lg shadow-[#F07F00]/20 transition focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-[#282828] focus-visible:ring-[#F07F00]">
+          Надіслати
+        </button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- Модальне вікно імітації успішного надсилання -->
+<div id="successModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDescription"
+  class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
+  <div class="bg-[#282828] border border-[#3D3D3D] rounded-2xl max-w-md w-full p-6 sm:p-7 shadow-2xl text-center space-y-4">
+    <div class="w-14 h-14 mx-auto rounded-full bg-green-500/15 border border-green-500/40 flex items-center justify-center text-green-400">
+      <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+      </svg>
+    </div>
+    <h3 id="modalTitle" class="text-xl font-black text-white">
+      Дякуємо! Ваше повідомлення успішно надіслано.
+    </h3>
+    <p id="modalDescription" class="text-xs sm:text-sm text-gray-300 leading-relaxed">
+      Форма успішно пройшла клієнтську валідацію. Демонстрація успішного надсилання запиту.
+    </p>
+    <div class="pt-2">
+      <button type="button" id="closeModalBtn"
+        class="w-full h-11 bg-[#F07F00] hover:bg-[#D66F00] text-white font-bold text-sm rounded-xl transition focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-[#282828] focus-visible:ring-[#F07F00]">
+        Закрити
+      </button>
+    </div>
+  </div>
+</div>
 <footer class="mt-16 bg-[#282828] border-t border-[#3D3D3D] text-gray-400 text-sm text-left">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10">
@@ -1365,5 +1489,7 @@
   });
 </script>
 <script src="js/widget.js" defer></script>
+<script src="assets/js/validation.js" defer></script>
+</body>
 </body>
 </html>
