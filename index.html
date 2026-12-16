@@ -5,31 +5,36 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>VRM-Техніка — Японські мінітрактори та спецтехніка в Україні</title>
   <meta name="description" content="Прямий імпорт японських мінітракторів Kubota, Yanmar, Iseki, мініекскаваторів та навісного обладнання. Безкоштовна доставка по Україні та гарантія!">
-<link rel="preload" as="image" href="assets/img/tractor.webp" fetchpriority="high" />
-  <!-- Google Fonts: Montserrat (Крок 2: неблокуюче завантаження + display=swap) -->
+
+  <!-- Пріоритетне попереднє завантаження головного банера (LCP) -->
+  <link rel="preload" as="image" href="assets/img/tractor.webp" fetchpriority="high">
+
+  <!-- Google Fonts: Montserrat (оптимізований набір накреслень + неблокуюче завантаження) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
     rel="stylesheet"
-    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap"
     media="print"
     onload="this.media='all'"
   >
   <noscript>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap">
   </noscript>
 
-  <!-- Phosphor Icons -->
+  <!-- Статичний скомпільований CSS (замість важкого Tailwind CDN та inline style) -->
+  <link rel="stylesheet" href="assets/css/tailwind.css">
+
+  <!-- Phosphor Icons (відкладене завантаження defer) -->
   <script src="https://unpkg.com/@phosphor-icons/web" defer></script>
 
-  <!-- Попереднє завантаження головного фото -->
-  <link rel="preload" as="image" href="assets/img/tractor.webp" fetchpriority="high" />
-
-  <<link rel="stylesheet" href="assets/css/tailwind.css" />
-
-  <!-- Swiper та Fancybox CSS -->
+  <!-- Неблокуюче підключення CSS плагінів (Swiper.js v11 та Fancybox v5) -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" media="print" onload="this.media='all'">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css">
+  </noscript>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚜</text></svg>">
 </head>
 <body class="bg-[#1E1E1E] text-gray-200 antialiased selection:bg-[#F07F00] selection:text-white flex flex-col min-h-screen">
@@ -136,7 +141,7 @@
     <section class="max-w-[1280px] mx-auto px-4 my-8">
       <div class="h-[500px] rounded-2xl bg-[#1E1E1E] relative overflow-hidden p-8 sm:p-12 flex items-center border border-white/10 shadow-2xl">
         
-        <!-- Крок 4: Фонове зображення LCP (fetchpriority="high", без loading="lazy") -->
+        <!-- Фонове зображення LCP (fetchpriority="high", без loading="lazy") -->
         <img 
           src="assets/img/tractor.webp"
           alt="Японський мінітрактор VRM-Техніка на майданчику" 
@@ -159,8 +164,8 @@
           </span>
           
           <h1 class="text-3xl sm:text-[40px] font-extrabold text-white leading-tight mt-5 min-h-[115px] sm:min-h-[100px]">
-  Найширший асортимент <span id="typed-brands" class="text-[#F07F00]">японських мінітракторів</span> в Україні
-</h1>
+            Найширший асортимент <span id="typed-brands" class="text-[#F07F00]">японських мінітракторів</span> в Україні
+          </h1>
           
           <p class="text-[#E2E8F0] text-lg sm:text-xl font-medium mt-4 leading-relaxed">
             Запрошуємо на випробування та живий запуск у Франківську й Рівному!
@@ -698,7 +703,7 @@
         <p class="text-xs text-gray-300 text-left">Перевірені відгуки покупців з наших офіційних соцмереж</p>
       </div>
 
-      <!-- Сітка відгуків -->
+  <!-- Сітка відгуків -->
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
 
         <!-- Відгук 1 (Facebook) -->
