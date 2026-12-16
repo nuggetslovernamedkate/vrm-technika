@@ -3,16 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Мінітрактор Yanmar AF-230 — VRM-Техніка | Японська спецтехніка в Україні</title>
-  <meta name="description" content="Купити японський мінітрактор Yanmar AF-230 в ідеальному стані. 23 к.с., 4х4, з ґрунтофрезою 170 см. Безкоштовна доставка по Україні або знижка при самовивозі!">
+  <title>Контакти та виставкові майданчики — VRM-Техніка | Японська спецтехніка в Україні</title>
+  <meta name="description" content="Контакти виставкових майданчиків спецтехніки VRM-Техніка в Івано-Франківську (с. Угринів) та Рівному. Запис на безкоштовний тест-драйв мінітракторів та екскаваторів.">
 
-  <!-- Google Fonts: Montserrat -->
+  <!-- Google Fonts: Montserrat (неблокуюче завантаження + display=swap) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap"
+    media="print"
+    onload="this.media='all'"
+  >
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap">
+  </noscript>
 
-  <!-- Phosphor Icons -->
-  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <!-- Phosphor Icons (відкладене завантаження defer) -->
+  <script src="https://unpkg.com/@phosphor-icons/web" defer></script>
 
   <!-- Tailwind CSS CDN with configuration -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -62,110 +70,109 @@
       background: #F07F00;
     }
   </style>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚜</text></svg>">
 </head>
 <body class="bg-[#1E1E1E] text-gray-200 antialiased selection:bg-[#F07F00] selection:text-white flex flex-col min-h-screen">
 
-   <!-- ================================================================= -->
-<!-- 1. GLOBAL HEADER                                                  -->
-<!-- ================================================================= -->
-<header class="w-full bg-[#282828] border-b border-[#3D3D3D] sticky top-0 z-50">
-  
-  <!-- Top Micro Bar -->
-  <div class="border-b border-white/10 py-2.5 w-full bg-[#1E1E1E]/90 backdrop-blur-md">
-    <div class="max-w-[1280px] mx-auto px-4 flex flex-wrap justify-between items-center gap-4 text-xs sm:text-sm text-[#F8FAFC]">
-      
-      <!-- Ліва частина: Номери та локації майданчиків (клікабельні виклики) -->
-      <div class="flex flex-wrap items-center gap-4 sm:gap-6">
-        <div class="flex items-center gap-1.5">
-          <i class="ph-bold ph-map-pin text-[#F07F00] text-base"></i>
-          <span><strong>Івано-Франківськ:</strong> <a href="tel:+380960612070" class="hover:text-[#F07F00] transition-colors">(096) 061-20-70</a></span>
-        </div>
-        <div class="flex items-center gap-1.5">
-          <i class="ph-bold ph-map-pin text-[#F07F00] text-base"></i>
-          <span><strong>Рівне:</strong> <a href="tel:+380960729689" class="hover:text-[#F07F00] transition-colors">(096) 072-96-89</a></span>
-        </div>
-        <div class="hidden xl:flex items-center gap-1.5 text-white/80">
-          <i class="ph-bold ph-clock text-[#F07F00] text-base"></i>
-          <span>Пн-Сб 09:00–18:00</span>
-        </div>
-      </div>
-
-      <!-- Права частина: Валюта та Доставка -->
-      <div class="flex items-center gap-5 ml-auto">
-        <!-- Перемикач валют -->
-        <div class="flex items-center gap-1.5 bg-white/10 px-2.5 py-1 rounded text-xs font-bold">
-          <span class="text-[#F07F00] cursor-pointer">UAH</span>
-          <span class="text-white/40">|</span>
-          <span class="text-white/70 hover:text-white cursor-pointer transition">USD</span>
-          <span class="text-white/40">|</span>
-          <span class="text-white/70 hover:text-white cursor-pointer transition">EUR</span>
-        </div>
-
-        <!-- Посилання Доставка та ПДВ -->
-        <a href="contacts.html" class="hover:text-[#F07F00] transition-colors font-medium text-xs sm:text-sm">
-          Доставка та ПДВ
-        </a>
-      </div>
-
-    </div>
-  </div>
-
-  <!-- Main Navigation Bar -->
-  <div class="max-w-[1280px] mx-auto px-4 h-[88px] sm:h-[96px] flex items-center justify-between gap-3 sm:gap-4">
+  <!-- ================================================================= -->
+  <!-- 1. GLOBAL HEADER                                                  -->
+  <!-- ================================================================= -->
+  <header class="w-full bg-[#282828] border-b border-[#3D3D3D] sticky top-0 z-50">
     
-    <!-- 1. Фірмовий Логотип VRM-Техніка -> перехід на Головну -->
-    <a href="index.html" class="flex flex-col items-center shrink-0 select-none pr-1">
-      <span class="text-[#F07F00] font-black text-[26px] sm:text-[30px] leading-none tracking-tight">VRM</span>
-      <span class="text-white font-extrabold text-[10px] sm:text-[11px] tracking-[0.25em] leading-tight uppercase mt-0.5">ТЕХНІКА</span>
-    </a>
+    <!-- Top Micro Bar -->
+    <div class="border-b border-white/10 py-2.5 w-full bg-[#1E1E1E]/90 backdrop-blur-md">
+      <div class="max-w-[1280px] mx-auto px-4 flex flex-wrap justify-between items-center gap-4 text-xs sm:text-sm text-[#F8FAFC]">
+        
+        <!-- Ліва частина: Номери та локації майданчиків -->
+        <div class="flex flex-wrap items-center gap-4 sm:gap-6">
+          <div class="flex items-center gap-1.5">
+            <i class="ph-bold ph-map-pin text-[#F07F00] text-base"></i>
+            <span><strong>Івано-Франківськ:</strong> <a href="tel:+380960612070" class="hover:text-[#F07F00] transition-colors">(096) 061-20-70</a></span>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <i class="ph-bold ph-map-pin text-[#F07F00] text-base"></i>
+            <span><strong>Рівне:</strong> <a href="tel:+380960729689" class="hover:text-[#F07F00] transition-colors">(096) 072-96-89</a></span>
+          </div>
+          <div class="hidden xl:flex items-center gap-1.5 text-white/80">
+            <i class="ph-bold ph-clock text-[#F07F00] text-base"></i>
+            <span>Пн-Сб 09:00–18:00</span>
+          </div>
+        </div>
 
-    <!-- 2. Кнопка Каталогу -> перехід у Каталог -->
-    <a href="catalog.html" class="h-12 bg-[#F07F00] hover:bg-[#D66F00] text-white px-4 sm:px-6 rounded-xl font-bold flex items-center gap-2 transition-colors cursor-pointer shrink-0 shadow-md">
-      <i class="ph-bold ph-squares-four text-xl"></i>
-      <span class="hidden md:inline">Каталог</span>
-      <i class="ph-bold ph-caret-down text-base hidden md:inline"></i>
-    </a>
+        <!-- Права частина: Валюта та Доставка -->
+        <div class="flex items-center gap-5 ml-auto">
+          <div class="flex items-center gap-1.5 bg-white/10 px-2.5 py-1 rounded text-xs font-bold">
+            <span class="text-[#F07F00] cursor-pointer">UAH</span>
+            <span class="text-white/40">|</span>
+            <span class="text-white/80 hover:text-white cursor-pointer transition">USD</span>
+            <span class="text-white/40">|</span>
+            <span class="text-white/80 hover:text-white cursor-pointer transition">EUR</span>
+          </div>
 
-    <!-- Search Bar -->
-    <div class="flex-1 max-w-xl mx-2 hidden lg:block">
-      <div class="relative">
-        <input type="text" placeholder="Пошук тракторів, фрез, навісного..." class="w-full bg-[#1E1E1E] text-white pl-11 pr-4 py-2.5 rounded-xl border border-[#3D3D3D] focus:border-[#F07F00] focus:outline-none text-sm transition">
-        <i class="ph-bold ph-magnifying-glass absolute left-3.5 top-3 text-gray-400 text-base"></i>
+          <a href="contacts.html" class="hover:text-[#F07F00] transition-colors font-medium text-xs sm:text-sm">
+            Доставка та ПДВ
+          </a>
+        </div>
+
       </div>
     </div>
 
-    <!-- Дії користувача -->
-    <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+    <!-- Main Navigation Bar -->
+    <div class="max-w-[1280px] mx-auto px-4 h-[88px] sm:h-[96px] flex items-center justify-between gap-3 sm:gap-4">
       
-      <!-- 3. Кнопка Зв'язатися -> перехід на Контакти -->
-      <a href="contacts.html" class="h-12 px-3 sm:px-4 bg-white/10 hover:bg-white/20 text-white font-semibold rounded-xl flex items-center gap-2 transition-colors shrink-0">
-        <i class="ph-bold ph-chats-teardrop text-xl text-[#F07F00]"></i>
-        <span class="text-sm hidden md:inline">Зв'язатися</span>
+      <!-- 1. Фірмовий Логотип VRM-Техніка -->
+      <a href="index.html" class="flex flex-col items-center shrink-0 select-none pr-1">
+        <span class="text-[#F07F00] font-black text-[26px] sm:text-[30px] leading-none tracking-tight">VRM</span>
+        <span class="text-white font-extrabold text-[10px] sm:text-[11px] tracking-[0.25em] leading-tight uppercase mt-0.5">ТЕХНІКА</span>
       </a>
 
-      <!-- 4. Кнопка Запчастини -> веде до розділу в каталозі -->
-      <a href="catalog.html" class="h-12 px-3 sm:px-4 bg-transparent border border-[#F07F00] text-[#F07F00] hover:bg-[#F07F00] hover:text-white font-bold text-sm rounded-xl flex items-center gap-1.5 transition-colors shrink-0">
-        <span class="hidden sm:inline">Запчастини</span>
-        <i class="ph-bold ph-arrow-up-right text-base"></i>
+      <!-- 2. Кнопка Каталогу -->
+      <a href="catalog.html" class="h-12 bg-[#F07F00] hover:bg-[#D66F00] text-white px-4 sm:px-6 rounded-xl font-bold flex items-center gap-2 transition-colors cursor-pointer shrink-0 shadow-md">
+        <i class="ph-bold ph-squares-four text-xl"></i>
+        <span class="hidden md:inline">Каталог</span>
+        <i class="ph-bold ph-caret-down text-base hidden md:inline"></i>
       </a>
 
-      <!-- 5. Кнопка Кошик -> перехід на оформлення замовлення -->
-      <a href="checkout.html" class="p-2.5 sm:px-4 sm:py-2.5 rounded-xl bg-[#F07F00]/10 border border-[#F07F00]/30 text-[#F07F00] hover:bg-[#F07F00] hover:text-white transition flex items-center gap-2 font-bold text-sm group">
-  <i class="ph-bold ph-shopping-cart-simple text-xl"></i>
-  <span class="hidden sm:inline">Кошик</span>
-  <span class="bg-[#F07F00] text-white text-[10px] px-1.5 py-0.5 rounded-md font-extrabold group-hover:bg-white group-hover:text-[#F07F00]">1</span>
-</a>
+      <!-- Search Bar -->
+      <div class="flex-1 max-w-xl mx-2 hidden lg:block">
+        <div class="relative">
+          <input type="text" aria-label="Пошук тракторів, фрез, навісного обладнання" placeholder="Пошук тракторів, фрез, навісного..." class="w-full bg-[#1E1E1E] text-white pl-11 pr-4 py-2.5 rounded-xl border border-[#3D3D3D] focus:border-[#F07F00] focus:outline-none text-sm transition">
+          <i class="ph-bold ph-magnifying-glass absolute left-3.5 top-3 text-gray-400 text-base"></i>
+        </div>
+      </div>
 
+      <!-- Дії користувача -->
+      <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+        
+        <!-- 3. Кнопка Зв'язатися -->
+        <a href="contacts.html" class="h-12 px-3 sm:px-4 bg-white/10 hover:bg-white/20 text-white font-semibold rounded-xl flex items-center gap-2 transition-colors shrink-0">
+          <i class="ph-bold ph-chats-teardrop text-xl text-[#F07F00]"></i>
+          <span class="text-sm hidden md:inline">Зв'язатися</span>
+        </a>
+
+        <!-- 4. Кнопка Запчастини -->
+        <a href="catalog.html" class="h-12 px-3 sm:px-4 bg-transparent border border-[#F07F00] text-[#F07F00] hover:bg-[#F07F00] hover:text-white font-bold text-sm rounded-xl flex items-center gap-1.5 transition-colors shrink-0">
+          <span class="hidden sm:inline">Запчастини</span>
+          <i class="ph-bold ph-arrow-up-right text-base"></i>
+        </a>
+
+        <!-- 5. Кнопка Кошик -->
+        <a href="checkout.html" class="p-2.5 sm:px-4 sm:py-2.5 rounded-xl bg-[#F07F00]/10 border border-[#F07F00]/30 text-[#F07F00] hover:bg-[#F07F00] hover:text-white transition flex items-center gap-2 font-bold text-sm group">
+          <i class="ph-bold ph-shopping-cart-simple text-xl"></i>
+          <span class="hidden sm:inline">Кошик</span>
+          <span class="bg-[#F07F00] text-white text-[10px] px-1.5 py-0.5 rounded-md font-extrabold group-hover:bg-white group-hover:text-[#F07F00]">1</span>
+        </a>
+
+      </div>
 
     </div>
+  </header>
 
-  </div>
-</header>
   <!-- ================================================================= -->
   <!-- 1. ХЛІБНІ КРИХТИ (BREADCRUMBS)                                    -->
   <!-- ================================================================= -->
   <nav class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-5 pb-3 text-left" aria-label="Хлібні крихти">
-    <ol class="flex items-center flex-wrap gap-2 text-xs sm:text-sm text-gray-400 font-medium">
+    <ol class="flex items-center flex-wrap gap-2 text-xs sm:text-sm text-gray-300 font-medium">
       <li>
         <a href="index.html" class="hover:text-white transition flex items-center gap-1.5">
           <i class="ph ph-house text-base"></i>
@@ -193,7 +200,7 @@
       <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight leading-tight">
         Виставкові майданчики та сервісні центри <span class="text-[#F07F00]">VRM-Техніка</span>
       </h1>
-      <p class="text-gray-300 text-sm sm:text-base lg:text-lg max-w-3xl leading-relaxed">
+      <p class="text-gray-200 text-sm sm:text-base lg:text-lg max-w-3xl leading-relaxed">
         Завітайте на наші локації для особистого огляду, холодного запуску двигуна, перевірки тиску гідравліки та повноцінного безкоштовного тест-драйву перед покупкою.
       </p>
     </section>
@@ -205,7 +212,7 @@
           <span class="text-xs font-extrabold uppercase tracking-widest text-[#F07F00]">Локації техніки</span>
           <h2 class="text-2xl sm:text-3xl font-black text-white mt-1">Наші головні майданчики</h2>
         </div>
-        <span class="text-xs text-gray-400 hidden sm:block font-medium">Працюємо щоденно без перерв</span>
+        <span class="text-xs text-gray-300 hidden sm:block font-medium">Працюємо щоденно без перерв</span>
       </div>
 
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
@@ -213,10 +220,14 @@
         <!-- МАЙДАНЧИК 1: ІВАНО-ФРАНКІВСЬК -->
         <article class="bg-[#282828] border border-[#3D3D3D] hover:border-[#F07F00] rounded-3xl overflow-hidden shadow-2xl transition duration-300 flex flex-col justify-between group">
           <div>
-            <!-- Фото майданчика з бейджем -->
+            <!-- Фото майданчика з бейджем (LCP: локальний WebP + fetchpriority="high") -->
             <div class="relative h-64 sm:h-72 w-full bg-[#1E1E1E] overflow-hidden">
-              <img src="https://images.unsplash.com/photo-1592878904946-b3cd8ae243d0?auto=format&fit=crop&w=900&q=80" 
+              <img src="assets/img/gallery-1.webp" 
                    alt="Виставковий майданчик спецтехніки Івано-Франківськ" 
+                   width="800"
+                   height="450"
+                   fetchpriority="high"
+                   decoding="async"
                    class="w-full h-full object-cover group-hover:scale-105 transition duration-700 ease-out">
               <div class="absolute inset-0 bg-gradient-to-t from-[#282828] via-transparent to-black/40"></div>
               
@@ -224,7 +235,7 @@
                 <span class="bg-[#1E1E1E]/90 backdrop-blur-md text-[#F07F00] text-xs font-extrabold px-3 py-1.5 rounded-lg border border-[#3D3D3D] flex items-center gap-1.5 shadow">
                   <i class="ph-bold ph-map-pin"></i> Головний шоурум та склад
                 </span>
-                <span class="bg-emerald-500/90 text-white text-[11px] font-bold px-2.5 py-1 rounded-md backdrop-blur-sm border border-emerald-400 w-fit">
+                <span class="bg-emerald-600/95 text-white text-[11px] font-bold px-2.5 py-1 rounded-md backdrop-blur-sm border border-emerald-400 w-fit">
                   В наявності > 50 тракторів
                 </span>
               </div>
@@ -236,10 +247,10 @@
                 <h3 class="text-2xl font-black text-white group-hover:text-[#F07F00] transition">
                   Майданчик «Івано-Франківськ»
                 </h3>
-                <p class="text-xs text-gray-400 mt-1">Виставка мінітракторів, екскаваторів та навісного обладнання</p>
+                <p class="text-xs text-gray-300 mt-1">Виставка мінітракторів, екскаваторів та навісного обладнання</p>
               </div>
 
-              <div class="space-y-3.5 text-xs sm:text-sm text-gray-300">
+              <div class="space-y-3.5 text-xs sm:text-sm text-gray-200">
                 <!-- Адреса -->
                 <div class="flex items-start gap-3">
                   <div class="w-8 h-8 rounded-lg bg-[#1E1E1E] border border-[#3D3D3D] text-[#F07F00] flex items-center justify-center shrink-0 mt-0.5">
@@ -296,10 +307,14 @@
         <!-- МАЙДАНЧИК 2: РІВНЕ -->
         <article class="bg-[#282828] border border-[#3D3D3D] hover:border-[#F07F00] rounded-3xl overflow-hidden shadow-2xl transition duration-300 flex flex-col justify-between group">
           <div>
-            <!-- Фото майданчика з бейджем -->
+            <!-- Фото майданчика з бейджем (локальний WebP) -->
             <div class="relative h-64 sm:h-72 w-full bg-[#1E1E1E] overflow-hidden">
-              <img src="https://images.unsplash.com/photo-1595246140625-573b715d11dc?auto=format&fit=crop&w=900&q=80" 
+              <img src="assets/img/gallery-3.webp" 
                    alt="Виставковий майданчик спецтехніки Рівне" 
+                   width="800"
+                   height="450"
+                   fetchpriority="high"
+                   decoding="async"
                    class="w-full h-full object-cover group-hover:scale-105 transition duration-700 ease-out">
               <div class="absolute inset-0 bg-gradient-to-t from-[#282828] via-transparent to-black/40"></div>
               
@@ -307,7 +322,7 @@
                 <span class="bg-[#1E1E1E]/90 backdrop-blur-md text-[#F07F00] text-xs font-extrabold px-3 py-1.5 rounded-lg border border-[#3D3D3D] flex items-center gap-1.5 shadow">
                   <i class="ph-bold ph-map-pin"></i> Регіональний філіал «Полісся»
                 </span>
-                <span class="bg-emerald-500/90 text-white text-[11px] font-bold px-2.5 py-1 rounded-md backdrop-blur-sm border border-emerald-400 w-fit">
+                <span class="bg-emerald-600/95 text-white text-[11px] font-bold px-2.5 py-1 rounded-md backdrop-blur-sm border border-emerald-400 w-fit">
                   Власний тестовий полігон
                 </span>
               </div>
@@ -319,10 +334,10 @@
                 <h3 class="text-2xl font-black text-white group-hover:text-[#F07F00] transition">
                   Майданчик «Рівне»
                 </h3>
-                <p class="text-xs text-gray-400 mt-1">Широкий модельний ряд техніки Kubota, Yanmar, Iseki та Mitsubishi</p>
+                <p class="text-xs text-gray-300 mt-1">Широкий модельний ряд техніки Kubota, Yanmar, Iseki та Mitsubishi</p>
               </div>
 
-              <div class="space-y-3.5 text-xs sm:text-sm text-gray-300">
+              <div class="space-y-3.5 text-xs sm:text-sm text-gray-200">
                 <!-- Адреса -->
                 <div class="flex items-start gap-3">
                   <div class="w-8 h-8 rounded-lg bg-[#1E1E1E] border border-[#3D3D3D] text-[#F07F00] flex items-center justify-center shrink-0 mt-0.5">
@@ -393,7 +408,7 @@
           <h2 class="text-2xl sm:text-3xl font-black text-white">
             Записатися на безкоштовний тест-драйв
           </h2>
-          <p class="text-xs sm:text-sm text-gray-300 max-w-2xl leading-relaxed">
+          <p class="text-xs sm:text-sm text-gray-200 max-w-2xl leading-relaxed">
             Оберіть бажану модель та зручний час візиту. Наш сервісний інженер підготує трактор, прогріє двигун та підключить будь-яке навісне обладнання до вашого приїзду.
           </p>
         </div>
@@ -404,8 +419,8 @@
             
             <!-- Поле: Локація -->
             <div>
-              <label class="block text-xs font-semibold text-gray-300 mb-1.5">Оберіть майданчик <span class="text-[#F07F00]">*</span></label>
-              <select required class="w-full bg-[#1E1E1E] text-white px-4 py-3 rounded-xl border border-[#3D3D3D] focus:border-[#F07F00] focus:outline-none text-xs sm:text-sm transition">
+              <label for="td-location" class="block text-xs font-semibold text-gray-200 mb-1.5">Оберіть майданчик <span class="text-[#F07F00]">*</span></label>
+              <select id="td-location" required class="w-full bg-[#1E1E1E] text-white px-4 py-3 rounded-xl border border-[#3D3D3D] focus:border-[#F07F00] focus:outline-none text-xs sm:text-sm transition">
                 <option value="ivano-frankivsk" selected>Івано-Франківськ (с. Угринів)</option>
                 <option value="rivne">Рівне (вул. Князя Володимира)</option>
               </select>
@@ -413,20 +428,20 @@
 
             <!-- Поле: Модель техніки -->
             <div>
-              <label class="block text-xs font-semibold text-gray-300 mb-1.5">Модель для тесту <span class="text-[#F07F00]">*</span></label>
-              <input type="text" required placeholder="Напр. Yanmar AF-230 або Kubota L1-225" class="w-full bg-[#1E1E1E] text-white px-4 py-3 rounded-xl border border-[#3D3D3D] focus:border-[#F07F00] focus:outline-none text-xs sm:text-sm transition placeholder-gray-500">
+              <label for="td-model" class="block text-xs font-semibold text-gray-200 mb-1.5">Модель для тесту <span class="text-[#F07F00]">*</span></label>
+              <input id="td-model" type="text" required placeholder="Напр. Yanmar AF-230 або Kubota L1-225" class="w-full bg-[#1E1E1E] text-white px-4 py-3 rounded-xl border border-[#3D3D3D] focus:border-[#F07F00] focus:outline-none text-xs sm:text-sm transition placeholder-gray-400">
             </div>
 
             <!-- Поле: Бажана дата -->
             <div>
-              <label class="block text-xs font-semibold text-gray-300 mb-1.5">Дата візиту <span class="text-[#F07F00]">*</span></label>
-              <input type="date" required class="w-full bg-[#1E1E1E] text-white px-4 py-3 rounded-xl border border-[#3D3D3D] focus:border-[#F07F00] focus:outline-none text-xs sm:text-sm transition">
+              <label for="td-date" class="block text-xs font-semibold text-gray-200 mb-1.5">Дата візиту <span class="text-[#F07F00]">*</span></label>
+              <input id="td-date" type="date" required class="w-full bg-[#1E1E1E] text-white px-4 py-3 rounded-xl border border-[#3D3D3D] focus:border-[#F07F00] focus:outline-none text-xs sm:text-sm transition">
             </div>
 
             <!-- Поле: Час візиту -->
             <div>
-              <label class="block text-xs font-semibold text-gray-300 mb-1.5">Зручний час <span class="text-[#F07F00]">*</span></label>
-              <select required class="w-full bg-[#1E1E1E] text-white px-4 py-3 rounded-xl border border-[#3D3D3D] focus:border-[#F07F00] focus:outline-none text-xs sm:text-sm transition">
+              <label for="td-time" class="block text-xs font-semibold text-gray-200 mb-1.5">Зручний час <span class="text-[#F07F00]">*</span></label>
+              <select id="td-time" required class="w-full bg-[#1E1E1E] text-white px-4 py-3 rounded-xl border border-[#3D3D3D] focus:border-[#F07F00] focus:outline-none text-xs sm:text-sm transition">
                 <option value="09:00 - 11:00">Ранковий (09:00 – 11:00)</option>
                 <option value="11:00 - 14:00" selected>Обідній (11:00 – 14:00)</option>
                 <option value="14:00 - 17:00">Денний (14:00 – 17:00)</option>
@@ -436,36 +451,35 @@
 
             <!-- Поле: Ваше ім'я -->
             <div>
-              <label class="block text-xs font-semibold text-gray-300 mb-1.5">Ваше ім'я <span class="text-[#F07F00]">*</span></label>
-              <input type="text" required placeholder="Василь Михайлович" class="w-full bg-[#1E1E1E] text-white px-4 py-3 rounded-xl border border-[#3D3D3D] focus:border-[#F07F00] focus:outline-none text-xs sm:text-sm transition placeholder-gray-500">
+              <label for="td-name" class="block text-xs font-semibold text-gray-200 mb-1.5">Ваше ім'я <span class="text-[#F07F00]">*</span></label>
+              <input id="td-name" type="text" required placeholder="Василь Михайлович" class="w-full bg-[#1E1E1E] text-white px-4 py-3 rounded-xl border border-[#3D3D3D] focus:border-[#F07F00] focus:outline-none text-xs sm:text-sm transition placeholder-gray-400">
             </div>
 
             <!-- Поле: Номер телефону -->
             <div>
-              <label class="block text-xs font-semibold text-gray-300 mb-1.5">Номер телефону <span class="text-[#F07F00]">*</span></label>
-              <input type="tel" required placeholder="+38 (067) 000-00-00" class="w-full bg-[#1E1E1E] text-white px-4 py-3 rounded-xl border border-[#3D3D3D] focus:border-[#F07F00] focus:outline-none text-xs sm:text-sm font-mono transition placeholder-gray-500">
+              <label for="td-phone" class="block text-xs font-semibold text-gray-200 mb-1.5">Номер телефону <span class="text-[#F07F00]">*</span></label>
+              <input id="td-phone" type="tel" required placeholder="+38 (067) 000-00-00" class="w-full bg-[#1E1E1E] text-white px-4 py-3 rounded-xl border border-[#3D3D3D] focus:border-[#F07F00] focus:outline-none text-xs sm:text-sm font-mono transition placeholder-gray-400">
             </div>
 
           </div>
 
           <div class="pt-3 flex flex-col sm:flex-row items-center justify-between gap-4">
-            <p class="text-[11px] text-gray-400 flex items-center gap-1.5">
+            <p class="text-[11px] text-gray-300 flex items-center gap-1.5">
               <i class="ph-bold ph-shield-check text-emerald-400 text-sm"></i>
               <span>Тест-драйв повністю безкоштовний і не зобов'язує до негайної покупки</span>
             </p>
 
             <button type="submit" 
-        class="w-full sm:w-auto h-16 px-10 sm:px-12 bg-[#F07F00] hover:bg-[#D66F00] text-white font-black text-base sm:text-lg rounded-full shadow-xl shadow-[#F07F00]/30 hover:shadow-[#F07F00]/50 transition-all duration-200 transform active:scale-[0.99] flex items-center justify-center gap-3.5">
-  <i class="ph-bold ph-calendar-check text-2xl shrink-0"></i>
-  <span>Забронювати час тест-драйву</span>
-</button>
+                    class="w-full sm:w-auto h-16 px-10 sm:px-12 bg-[#F07F00] hover:bg-[#D66F00] text-white font-black text-base sm:text-lg rounded-full shadow-xl shadow-[#F07F00]/30 hover:shadow-[#F07F00]/50 transition-all duration-200 transform active:scale-[0.99] flex items-center justify-center gap-3.5">
+              <i class="ph-bold ph-calendar-check text-2xl shrink-0"></i>
+              <span>Забронювати час тест-драйву</span>
+            </button>
           </div>
 
         </form>
       </div>
     </section>
 
-    
     <!-- 6. БЛОК КАРТИ ТА ЧАСТІ ЗАПИТАННЯ (FAQ) -->
     <section class="space-y-8 pt-4 text-left">
       <div>
@@ -475,7 +489,7 @@
 
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
         
-        <!-- Карта-заглушка з маркерами (lg:col-span-7) -->
+        <!-- Карта проїзду (lg:col-span-7) -->
         <div class="lg:col-span-7 bg-[#282828] rounded-3xl border border-[#3D3D3D] overflow-hidden shadow-2xl p-4 space-y-3">
           <div class="flex items-center justify-between px-2">
             <div class="flex items-center gap-2 text-xs font-bold text-white">
@@ -490,7 +504,7 @@
             </div>
           </div>
 
-          <!-- Вбудований контейнер карти з темною стилізацією -->
+          <!-- Вбудований контейнер карти -->
           <div class="aspect-[16/10] w-full rounded-2xl overflow-hidden border border-[#3D3D3D] relative map-dark">
             <iframe 
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d168532.7482455823!2d24.629392233633215!3d48.95663738096235!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4730c115793ec515%3A0x7d0e52702580a5e!2z0KPQs9GA0LjQvdGW0LIsIelement0LLQsNC90L4t0KTRgNCw0L3QutGW0LLRgdGM0LrQsCDQvtCx0LvQsNGB0YLRjA!5e0!3m2!1suk!2sua!4v1700000000000!5m2!1suk!2sua" 
@@ -498,17 +512,17 @@
               allowfullscreen="" 
               loading="lazy" 
               referrerpolicy="no-referrer-when-downgrade"
-              title="Карта проїзду до виставкових майданчиків">
+              title="Карта проїзду до виставкових майданчиків VRM-Техніка">
             </iframe>
 
             <!-- Плаваючий швидкий перемикач філій над картою -->
             <div class="absolute bottom-3 left-3 right-3 bg-[#1E1E1E]/95 backdrop-blur-md p-3 rounded-xl border border-[#3D3D3D] flex flex-col sm:flex-row items-center justify-between gap-2 text-xs">
-              <span class="text-gray-300">Потрібна допомога навігатора в дорозі?</span>
+              <span class="text-gray-200">Потрібна допомога навігатора в дорозі?</span>
               <div class="flex items-center gap-2 w-full sm:w-auto">
-                <a href="https://maps.google.com/?q=вул.+Галицька+29Б+Угринів" target="_blank" class="flex-1 sm:flex-none text-center px-3 py-1.5 rounded-lg bg-[#282828] hover:bg-[#F07F00] text-white transition font-bold border border-[#3D3D3D]">
+                <a href="https://maps.google.com/?q=вул.+Галицька+29Б+Угринів" target="_blank" rel="noopener noreferrer" class="flex-1 sm:flex-none text-center px-3 py-1.5 rounded-lg bg-[#282828] hover:bg-[#F07F00] text-white transition font-bold border border-[#3D3D3D]">
                   Франківськ (Waze / Maps)
                 </a>
-                <a href="https://maps.google.com/?q=вул.+Князя+Володимира+112А+Рівне" target="_blank" class="flex-1 sm:flex-none text-center px-3 py-1.5 rounded-lg bg-[#282828] hover:bg-[#F07F00] text-white transition font-bold border border-[#3D3D3D]">
+                <a href="https://maps.google.com/?q=вул.+Князя+Володимира+112А+Рівне" target="_blank" rel="noopener noreferrer" class="flex-1 sm:flex-none text-center px-3 py-1.5 rounded-lg bg-[#282828] hover:bg-[#F07F00] text-white transition font-bold border border-[#3D3D3D]">
                   Рівне (Waze / Maps)
                 </a>
               </div>
@@ -521,33 +535,33 @@
           
           <!-- Питання 1 -->
           <div class="bg-[#282828] border border-[#3D3D3D] rounded-2xl p-5 space-y-2 transition duration-200">
-            <button onclick="toggleFaq('faq-1', this)" class="w-full flex items-center justify-between text-left font-bold text-sm sm:text-base text-white group focus:outline-none">
+            <button type="button" aria-expanded="true" aria-controls="faq-1" onclick="toggleFaq('faq-1', this)" class="w-full flex items-center justify-between text-left font-bold text-sm sm:text-base text-white group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F07F00] rounded">
               <span>Чи обов'язково записуватись перед приїздом?</span>
-              <i class="ph-bold ph-caret-down text-[#F07F00] text-lg transition-transform duration-300"></i>
+              <i class="ph-bold ph-caret-down text-[#F07F00] text-lg transition-transform duration-300 rotate-180"></i>
             </button>
-            <div id="faq-1" class="text-xs sm:text-sm text-gray-300 leading-relaxed pt-2 border-t border-[#3D3D3D]/60">
+            <div id="faq-1" class="text-xs sm:text-sm text-gray-200 leading-relaxed pt-2 border-t border-[#3D3D3D]/60">
               Ні, ви можете приїхати у будь-який зручний час у межах нашого робочого графіку. Проте попередній запис гарантує, що конкретна модель буде заздалегідь заправлена паливом, очищена та підготовлена до повного тест-драйву з навіскою.
             </div>
           </div>
 
           <!-- Питання 2 -->
           <div class="bg-[#282828] border border-[#3D3D3D] rounded-2xl p-5 space-y-2 transition duration-200">
-            <button onclick="toggleFaq('faq-2', this)" class="w-full flex items-center justify-between text-left font-bold text-sm sm:text-base text-white group focus:outline-none">
+            <button type="button" aria-expanded="false" aria-controls="faq-2" onclick="toggleFaq('faq-2', this)" class="w-full flex items-center justify-between text-left font-bold text-sm sm:text-base text-white group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F07F00] rounded">
               <span>Чи можна випробувати фрезу та гідравліку?</span>
               <i class="ph-bold ph-caret-down text-[#F07F00] text-lg transition-transform duration-300"></i>
             </button>
-            <div id="faq-2" class="text-xs sm:text-sm text-gray-300 leading-relaxed pt-2 border-t border-[#3D3D3D]/60 hidden">
+            <div id="faq-2" class="text-xs sm:text-sm text-gray-200 leading-relaxed pt-2 border-t border-[#3D3D3D]/60 hidden">
               Так, на обох майданчиках є спеціальні випробувальні ділянки та сервісні бокси. Ви зможете власноруч перевірити роботу вала відбору потужності (ВВП) на всіх швидкостях, функцію плаваючого горизонту ґрунтофрези та тиск у циліндрах.
             </div>
           </div>
 
           <!-- Питання 3 -->
           <div class="bg-[#282828] border border-[#3D3D3D] rounded-2xl p-5 space-y-2 transition duration-200">
-            <button onclick="toggleFaq('faq-3', this)" class="w-full flex items-center justify-between text-left font-bold text-sm sm:text-base text-white group focus:outline-none">
+            <button type="button" aria-expanded="false" aria-controls="faq-3" onclick="toggleFaq('faq-3', this)" class="w-full flex items-center justify-between text-left font-bold text-sm sm:text-base text-white group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F07F00] rounded">
               <span>Чи можна одразу купити та забрати техніку?</span>
               <i class="ph-bold ph-caret-down text-[#F07F00] text-lg transition-transform duration-300"></i>
             </button>
-            <div id="faq-3" class="text-xs sm:text-sm text-gray-300 leading-relaxed pt-2 border-t border-[#3D3D3D]/60 hidden">
+            <div id="faq-3" class="text-xs sm:text-sm text-gray-200 leading-relaxed pt-2 border-t border-[#3D3D3D]/60 hidden">
               Так! Усі представлені на майданчиках трактори мають повний пакет готових реєстраційних документів. Ви можете забрати техніку власним причепом (ми безкоштовно допоможемо завантажити) або замовити нашу безкоштовну доставку прямо у ваше подвір'я.
             </div>
           </div>
@@ -562,140 +576,139 @@
   <!-- ================================================================= -->
   <!-- GLOBAL FOOTER                                                     -->
   <!-- ================================================================= -->
- <footer class="mt-16 bg-[#282828] border-t border-[#3D3D3D] text-gray-400 text-sm text-left">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10">
-      
-      <!-- Блок 1: Логотип, короткий опис та соцмережі -->
-      <div class="lg:col-span-3 space-y-4 text-left">
-        <a href="index.html" class="flex items-center gap-3">
-          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-[#F07F00] to-[#D66F00] flex items-center justify-center text-white shadow-lg shadow-[#F07F00]/20">
-            <i class="ph-fill ph-tractor text-2xl"></i>
-          </div>
-          <div class="leading-none text-left">
-            <span class="text-xl font-black tracking-wider text-white">VRM<span class="text-[#F07F00]">-ТЕХНІКА</span></span>
-            <span class="block text-[10px] tracking-widest uppercase text-gray-400 font-medium mt-0.5">Японська спецтехніка</span>
-          </div>
-        </a>
-        <p class="text-xs text-gray-400 leading-relaxed text-left">
-          Прямий імпортер японських мінітракторів, екскаваторів та навісного обладнання. Доставка власним автотранспортом по всій Україні без передоплати.
-        </p>
+  <footer class="mt-16 bg-[#282828] border-t border-[#3D3D3D] text-gray-300 text-sm text-left">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10">
         
-        <!-- Соцмережі під логотипом -->
-        <div class="flex items-center gap-3 pt-1">
-          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-9 h-9 rounded-lg bg-[#1E1E1E] border border-[#3D3D3D] flex items-center justify-center text-gray-300 hover:text-[#F07F00] hover:border-[#F07F00] transition">
-            <i class="ph-bold ph-facebook-logo text-lg"></i>
-          </a>
-          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="w-9 h-9 rounded-lg bg-[#1E1E1E] border border-[#3D3D3D] flex items-center justify-center text-gray-300 hover:text-[#F07F00] hover:border-[#F07F00] transition">
-            <i class="ph-bold ph-youtube-logo text-lg"></i>
-          </a>
-          <a href="https://telegram.org" target="_blank" rel="noopener noreferrer" aria-label="Telegram" class="w-9 h-9 rounded-lg bg-[#1E1E1E] border border-[#3D3D3D] flex items-center justify-center text-gray-300 hover:text-[#F07F00] hover:border-[#F07F00] transition">
-            <i class="ph-bold ph-telegram-logo text-lg"></i>
-          </a>
-          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-9 h-9 rounded-lg bg-[#1E1E1E] border border-[#3D3D3D] flex items-center justify-center text-gray-300 hover:text-[#F07F00] hover:border-[#F07F00] transition">
-            <i class="ph-bold ph-instagram-logo text-lg"></i>
-          </a>
-        </div>
-      </div>
-
-      <!-- Блок 2: Корисне -->
-      <div class="lg:col-span-2 text-left">
-        <h4 class="text-white font-bold text-sm mb-4 uppercase tracking-wider text-left">Корисне</h4>
-        <ul class="space-y-2.5 text-xs text-left">
-          <li><a href="index.html" class="hover:text-[#F07F00] transition">Про нас</a></li>
-          <li><a href="contacts.html" class="hover:text-[#F07F00] transition">Доставка</a></li>
-          <li><a href="#" class="hover:text-[#F07F00] transition">Політика конфіденційності</a></li>
-          <li><a href="#" class="hover:text-[#F07F00] transition">Правила та умови</a></li>
-          <li><a href="#" class="hover:text-[#F07F00] transition">Мій акаунт</a></li>
-          <li><a href="checkout.html" class="hover:text-[#F07F00] transition">Мої замовлення</a></li>
-        </ul>
-      </div>
-
-      <!-- Блок 3: Клієнтам (Контакти тепер ведуть на contacts.html) -->
-     <!-- Блок 3: Клієнтам -->
-<div class="lg:col-span-2 text-left">
-  <h4 class="text-white font-bold text-sm mb-4 uppercase tracking-wider text-left">Клієнтам</h4>
-  <ul class="space-y-2.5 text-xs text-left">
-    <li><a href="contacts.html" class="hover:text-[#F07F00] transition">Контакти</a></li>
-    <li><a href="#" class="hover:text-[#F07F00] transition">Повернення</a></li>
-    <li><a href="catalog.html" class="hover:text-[#F07F00] transition">Карта сайту</a></li>
-    <li><a href="catalog.html" class="hover:text-[#F07F00] transition">Виробники</a></li>
-  </ul>
-</div>
-
-      <!-- Блок 4: КОНТАКТИ (3 локації + телефони + email) -->
-      <div class="lg:col-span-5 space-y-4 text-left">
-        <h4 class="text-white font-bold text-sm mb-4 uppercase tracking-wider text-left">Контакти</h4>
-        
-        <div class="space-y-4 text-xs text-left">
-          <!-- Локація 1: Угринів -->
-          <div class="space-y-1 text-left">
-            <a href="contacts.html" class="flex items-start gap-2 text-white font-semibold text-left hover:text-[#F07F00] transition group">
-              <i class="ph-bold ph-map-pin text-[#F07F00] text-base shrink-0 mt-0.5"></i>
-              <span class="group-hover:underline">вул. Галицька, 29Б, с. Угринів, Івано-Франківська обл.</span>
-            </a>
-            <div class="flex flex-wrap items-center gap-x-4 gap-y-1 pl-6 text-gray-300">
-              <a href="tel:+380960612070" class="hover:text-[#F07F00] transition font-medium">(096) 061-20-70</a>
-              <span class="text-[#3D3D3D]">|</span>
-              <a href="tel:+380506751621" class="hover:text-[#F07F00] transition font-medium">(050) 675-16-21</a>
+        <!-- Блок 1: Логотип, короткий опис та соцмережі -->
+        <div class="lg:col-span-3 space-y-4 text-left">
+          <a href="index.html" class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-[#F07F00] to-[#D66F00] flex items-center justify-center text-white shadow-lg shadow-[#F07F00]/20">
+              <i class="ph-fill ph-tractor text-2xl"></i>
             </div>
-          </div>
-
-          <!-- Локація 2: Івано-Франківськ -->
-          <div class="space-y-1 text-left">
-            <a href="contacts.html" class="flex items-start gap-2 text-white font-semibold text-left hover:text-[#F07F00] transition group">
-              <i class="ph-bold ph-map-pin text-[#F07F00] text-base shrink-0 mt-0.5"></i>
-              <span class="group-hover:underline">Калуське шосе, 2А, м. Івано-Франківськ, Івано-Франківська обл.</span>
-            </a>
-            <div class="flex flex-wrap items-center gap-x-4 gap-y-1 pl-6 text-gray-300">
-              <a href="tel:+380960612070" class="hover:text-[#F07F00] transition font-medium">(096) 061-20-70</a>
-              <span class="text-[#3D3D3D]">|</span>
-              <a href="tel:+380506751621" class="hover:text-[#F07F00] transition font-medium">(050) 675-16-21</a>
+            <div class="leading-none text-left">
+              <span class="text-xl font-black tracking-wider text-white">VRM<span class="text-[#F07F00]">-ТЕХНІКА</span></span>
+              <span class="block text-[10px] tracking-widest uppercase text-gray-300 font-medium mt-0.5">Японська спецтехніка</span>
             </div>
-          </div>
-
-          <!-- Локація 3: Рівне -->
-          <div class="space-y-1 text-left">
-            <a href="contacts.html" class="flex items-start gap-2 text-white font-semibold text-left hover:text-[#F07F00] transition group">
-              <i class="ph-bold ph-map-pin text-[#F07F00] text-base shrink-0 mt-0.5"></i>
-              <span class="group-hover:underline">вул. Князя Володимира, 112А, м. Рівне, Рівненська обл.</span>
+          </a>
+          <p class="text-xs text-gray-300 leading-relaxed text-left">
+            Прямий імпортер японських мінітракторів, екскаваторів та навісного обладнання. Доставка власним автотранспортом по всій Україні без передоплати.
+          </p>
+          
+          <!-- Соцмережі під логотипом -->
+          <div class="flex items-center gap-3 pt-1">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-9 h-9 rounded-lg bg-[#1E1E1E] border border-[#3D3D3D] flex items-center justify-center text-gray-300 hover:text-[#F07F00] hover:border-[#F07F00] transition">
+              <i class="ph-bold ph-facebook-logo text-lg"></i>
             </a>
-            <div class="flex flex-wrap items-center gap-x-4 gap-y-1 pl-6 text-gray-300">
-              <a href="tel:+380960729689" class="hover:text-[#F07F00] transition font-medium">(096) 072-96-89</a>
-              <span class="text-[#3D3D3D]">|</span>
-              <a href="tel:+380506751815" class="hover:text-[#F07F00] transition font-medium">(050) 675-18-15</a>
-            </div>
-          </div>
-
-          <!-- Електронна пошта -->
-          <div class="pt-2 border-t border-[#3D3D3D] text-left">
-            <a href="mailto:vrmtechnics@gmail.com" class="inline-flex items-center gap-2 text-white hover:text-[#F07F00] transition font-semibold">
-              <i class="ph-bold ph-envelope-simple text-[#F07F00] text-base"></i>
-              <span>vrmtechnics@gmail.com</span>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="w-9 h-9 rounded-lg bg-[#1E1E1E] border border-[#3D3D3D] flex items-center justify-center text-gray-300 hover:text-[#F07F00] hover:border-[#F07F00] transition">
+              <i class="ph-bold ph-youtube-logo text-lg"></i>
+            </a>
+            <a href="https://telegram.org" target="_blank" rel="noopener noreferrer" aria-label="Telegram" class="w-9 h-9 rounded-lg bg-[#1E1E1E] border border-[#3D3D3D] flex items-center justify-center text-gray-300 hover:text-[#F07F00] hover:border-[#F07F00] transition">
+              <i class="ph-bold ph-telegram-logo text-lg"></i>
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-9 h-9 rounded-lg bg-[#1E1E1E] border border-[#3D3D3D] flex items-center justify-center text-gray-300 hover:text-[#F07F00] hover:border-[#F07F00] transition">
+              <i class="ph-bold ph-instagram-logo text-lg"></i>
             </a>
           </div>
         </div>
+
+        <!-- Блок 2: Корисне -->
+        <div class="lg:col-span-2 text-left">
+          <h3 class="text-white font-bold text-sm mb-4 uppercase tracking-wider text-left">Корисне</h3>
+          <ul class="space-y-2.5 text-xs text-left">
+            <li><a href="index.html" class="hover:text-[#F07F00] transition">Про нас</a></li>
+            <li><a href="contacts.html" class="hover:text-[#F07F00] transition">Доставка</a></li>
+            <li><a href="#" class="hover:text-[#F07F00] transition">Політика конфіденційності</a></li>
+            <li><a href="#" class="hover:text-[#F07F00] transition">Правила та умови</a></li>
+            <li><a href="#" class="hover:text-[#F07F00] transition">Мій акаунт</a></li>
+            <li><a href="checkout.html" class="hover:text-[#F07F00] transition">Мої замовлення</a></li>
+          </ul>
+        </div>
+
+        <!-- Блок 3: Клієнтам -->
+        <div class="lg:col-span-2 text-left">
+          <h3 class="text-white font-bold text-sm mb-4 uppercase tracking-wider text-left">Клієнтам</h3>
+          <ul class="space-y-2.5 text-xs text-left">
+            <li><a href="contacts.html" class="hover:text-[#F07F00] transition">Контакти</a></li>
+            <li><a href="#" class="hover:text-[#F07F00] transition">Повернення</a></li>
+            <li><a href="catalog.html" class="hover:text-[#F07F00] transition">Карта сайту</a></li>
+            <li><a href="catalog.html" class="hover:text-[#F07F00] transition">Виробники</a></li>
+          </ul>
+        </div>
+
+        <!-- Блок 4: КОНТАКТИ (3 локації + телефони + email) -->
+        <div class="lg:col-span-5 space-y-4 text-left">
+          <h3 class="text-white font-bold text-sm mb-4 uppercase tracking-wider text-left">Контакти</h3>
+          
+          <div class="space-y-4 text-xs text-left">
+            <!-- Локація 1: Угринів -->
+            <div class="space-y-1 text-left">
+              <a href="contacts.html" class="flex items-start gap-2 text-white font-semibold text-left hover:text-[#F07F00] transition group">
+                <i class="ph-bold ph-map-pin text-[#F07F00] text-base shrink-0 mt-0.5"></i>
+                <span class="group-hover:underline">вул. Галицька, 29Б, с. Угринів, Івано-Франківська обл.</span>
+              </a>
+              <div class="flex flex-wrap items-center gap-x-4 gap-y-1 pl-6 text-gray-300">
+                <a href="tel:+380960612070" class="hover:text-[#F07F00] transition font-medium">(096) 061-20-70</a>
+                <span class="text-[#3D3D3D]">|</span>
+                <a href="tel:+380506751621" class="hover:text-[#F07F00] transition font-medium">(050) 675-16-21</a>
+              </div>
+            </div>
+
+            <!-- Локація 2: Івано-Франківськ -->
+            <div class="space-y-1 text-left">
+              <a href="contacts.html" class="flex items-start gap-2 text-white font-semibold text-left hover:text-[#F07F00] transition group">
+                <i class="ph-bold ph-map-pin text-[#F07F00] text-base shrink-0 mt-0.5"></i>
+                <span class="group-hover:underline">Калуське шосе, 2А, м. Івано-Франківськ, Івано-Франківська обл.</span>
+              </a>
+              <div class="flex flex-wrap items-center gap-x-4 gap-y-1 pl-6 text-gray-300">
+                <a href="tel:+380960612070" class="hover:text-[#F07F00] transition font-medium">(096) 061-20-70</a>
+                <span class="text-[#3D3D3D]">|</span>
+                <a href="tel:+380506751621" class="hover:text-[#F07F00] transition font-medium">(050) 675-16-21</a>
+              </div>
+            </div>
+
+            <!-- Локація 3: Рівне -->
+            <div class="space-y-1 text-left">
+              <a href="contacts.html" class="flex items-start gap-2 text-white font-semibold text-left hover:text-[#F07F00] transition group">
+                <i class="ph-bold ph-map-pin text-[#F07F00] text-base shrink-0 mt-0.5"></i>
+                <span class="group-hover:underline">вул. Князя Володимира, 112А, м. Рівне, Рівненська обл.</span>
+              </a>
+              <div class="flex flex-wrap items-center gap-x-4 gap-y-1 pl-6 text-gray-300">
+                <a href="tel:+380960729689" class="hover:text-[#F07F00] transition font-medium">(096) 072-96-89</a>
+                <span class="text-[#3D3D3D]">|</span>
+                <a href="tel:+380506751815" class="hover:text-[#F07F00] transition font-medium">(050) 675-18-15</a>
+              </div>
+            </div>
+
+            <!-- Електронна пошта -->
+            <div class="pt-2 border-t border-[#3D3D3D] text-left">
+              <a href="mailto:vrmtechnics@gmail.com" class="inline-flex items-center gap-2 text-white hover:text-[#F07F00] transition font-semibold">
+                <i class="ph-bold ph-envelope-simple text-[#F07F00] text-base"></i>
+                <span>vrmtechnics@gmail.com</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
       </div>
 
-    </div>
-
-    <!-- Нижня інформаційна смуга -->
-    <div class="border-t border-[#3D3D3D] mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500 text-left">
-      <p>© 2026 ТОВ «ВРМ-ТЕХНІКА». Всі права захищені.</p>
-      <div class="flex items-center gap-6">
-        <a href="#" class="hover:text-gray-300 transition">Політика конфіденційності</a>
-        <a href="#" class="hover:text-gray-300 transition">Правила та умови</a>
-        <a href="catalog.html" class="hover:text-gray-300 transition">Карта сайту</a>
+      <!-- Нижня інформаційна смуга -->
+      <div class="border-t border-[#3D3D3D] mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-300 text-left">
+        <p>© 2026 ТОВ «ВРМ-ТЕХНІКА». Всі права захищені.</p>
+        <div class="flex items-center gap-6">
+          <a href="#" class="hover:text-white transition">Політика конфіденційності</a>
+          <a href="#" class="hover:text-white transition">Правила та умови</a>
+          <a href="catalog.html" class="hover:text-white transition">Карта сайту</a>
+        </div>
       </div>
     </div>
-  </div>
-</footer>
+  </footer>
 
   <!-- ================================================================= -->
   <!-- SCRIPTS                                                           -->
   <!-- ================================================================= -->
   <script>
-    // Просте перемикання акордеону FAQ
+    // Просте перемикання акордеону FAQ з оновленням aria-expanded
     function toggleFaq(id, btn) {
       const content = document.getElementById(id);
       const icon = btn.querySelector('i');
@@ -703,9 +716,11 @@
       if (content.classList.contains('hidden')) {
         content.classList.remove('hidden');
         icon.classList.add('rotate-180');
+        btn.setAttribute('aria-expanded', 'true');
       } else {
         content.classList.add('hidden');
         icon.classList.remove('rotate-180');
+        btn.setAttribute('aria-expanded', 'false');
       }
     }
   </script>
