@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>VRM-Техніка — Японські мінітрактори та спецтехніка в Україні</title>
   <meta name="description" content="Прямий імпорт японських мінітракторів Kubota, Yanmar, Iseki, мініекскаваторів та навісного обладнання. Безкоштовна доставка по Україні та гарантія!">
-
+<link rel="preload" as="image" href="assets/img/tractor.webp" fetchpriority="high" />
   <!-- Google Fonts: Montserrat (Крок 2: неблокуюче завантаження + display=swap) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,65 +19,17 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap">
   </noscript>
 
-  <!-- Phosphor Icons (Крок 3: відкладене завантаження defer) -->
+  <!-- Phosphor Icons -->
   <script src="https://unpkg.com/@phosphor-icons/web" defer></script>
 
-  <!-- Tailwind CSS CDN with configuration -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              DEFAULT: '#F07F00',
-              hover: '#D66F00',
-            },
-            dark: {
-              bg: '#1E1E1E',
-              surface: '#282828',
-              surfaceAlt: '#232323',
-              border: '#3D3D3D',
-            }
-          },
-          fontFamily: {
-            sans: ['Montserrat', 'sans-serif'],
-          }
-        }
-      }
-    }
-  </script>
+  <!-- Попереднє завантаження головного фото -->
+  <link rel="preload" as="image" href="assets/img/tractor.webp" fetchpriority="high" />
 
-  <style>
-    body {
-      background-color: #1E1E1E;
-      color: #E5E7EB;
-      font-family: 'Montserrat', sans-serif;
-    }
-    /* Стилізація скролбару */
-    ::-webkit-scrollbar {
-      width: 8px;
-      height: 8px;
-    }
-    ::-webkit-scrollbar-track {
-      background: #1E1E1E;
-    }
-    ::-webkit-scrollbar-thumb {
-      background: #3D3D3D;
-      border-radius: 4px;
-    }
-    ::-webkit-scrollbar-thumb:hover {
-      background: #F07F00;
-    }
-  </style>
+  <<link rel="stylesheet" href="assets/css/tailwind.css" />
 
-  <!-- Крок 3: Неблокуюче підключення CSS плагінів (Swiper.js v11 та Fancybox v5) -->
+  <!-- Swiper та Fancybox CSS -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" media="print" onload="this.media='all'">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" media="print" onload="this.media='all'">
-  <noscript>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css">
-  </noscript>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚜</text></svg>">
 </head>
 <body class="bg-[#1E1E1E] text-gray-200 antialiased selection:bg-[#F07F00] selection:text-white flex flex-col min-h-screen">
@@ -206,9 +158,9 @@
             <span>Безкоштовна доставка власним транспортом</span>
           </span>
           
-          <h1 class="text-3xl sm:text-[40px] font-extrabold text-white leading-tight mt-5">
-            Найширший асортимент <span id="typed-brands" class="text-[#F07F00]"></span> в Україні
-          </h1>
+          <h1 class="text-3xl sm:text-[40px] font-extrabold text-white leading-tight mt-5 min-h-[115px] sm:min-h-[100px]">
+  Найширший асортимент <span id="typed-brands" class="text-[#F07F00]">японських мінітракторів</span> в Україні
+</h1>
           
           <p class="text-[#E2E8F0] text-lg sm:text-xl font-medium mt-4 leading-relaxed">
             Запрошуємо на випробування та живий запуск у Франківську й Рівному!
